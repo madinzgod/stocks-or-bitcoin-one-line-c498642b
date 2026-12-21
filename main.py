@@ -1,8 +1,8 @@
 import os
 
 LINE = (
-    "Bitcoin will outperform AI stocks over the next 12 months: AI stocks "
-    "must deliver a future already in their price; Bitcoin only has to stay scarce."
+    "Bitcoin will beat AI stocks over the next year: AI shares are priced "
+    "for perfection, Bitcoin for a future almost nobody believes in yet."
 )
 
 os.makedirs("/output", exist_ok=True)
