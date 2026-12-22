@@ -1,9 +1,9 @@
 import os
 
 ENTRY = (
-    "Bitcoin wins the year, and not close: AI stocks must deliver "
-    "perfection already paid for, while scarce Bitcoin rides cheaper "
-    "money. Perfection breaks; scarcity compounds."
+    "Bitcoin wins the next year, easily: AI stocks priced for "
+    "perfection must deliver it; Bitcoin has no earnings to miss, "
+    "just scarcity as money cheapens. Perfection breaks."
 )
 
 
