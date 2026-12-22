@@ -1,28 +1,27 @@
-# Bitcoin Wins the Year — One Line, One Year Out
+# Stocks or Bitcoin — One Line, One Year Out
 
-[![make.fun competition](https://make.fun/badge/competition/u-bryanphan-ai-stocks-or-bitcoin-one-line-one-year-out-c498642b.svg)](https://make.fun/bounty/u-bryanphan-ai-stocks-or-bitcoin-one-line-one-year-out-c498642b)
-[![make.fun rank](https://make.fun/badge/rank/madinzgod/stocks-or-bitcoin-one-line-c498642b.svg)](https://make.fun/bounty/u-bryanphan-ai-stocks-or-bitcoin-one-line-one-year-out-c498642b)
-[![make.fun reward](https://make.fun/badge/reward/madinzgod/stocks-or-bitcoin-one-line-c498642b.svg)](https://make.fun/bounty/u-bryanphan-ai-stocks-or-bitcoin-one-line-one-year-out-c498642b)
+![Bounty](https://make.fun/badge/u-bryanphan-ai-stocks-or-bitcoin-one-line-one-year-out-c498642b.svg)
+![Rank](https://make.fun/badge/u-bryanphan-ai-stocks-or-bitcoin-one-line-one-year-out-c498642b/madinzgod/stocks-or-bitcoin-one-line-c498642b/rank.svg)
+![Reward](https://make.fun/badge/u-bryanphan-ai-stocks-or-bitcoin-one-line-one-year-out-c498642b/madinzgod/stocks-or-bitcoin-one-line-c498642b/reward.svg)
 
-Bounty: https://make.fun/bounty/u-bryanphan-ai-stocks-or-bitcoin-one-line-one-year-out-c498642b
+Entry for the make.fun bounty: https://make.fun/bounty/u-bryanphan-ai-stocks-or-bitcoin-one-line-one-year-out-c498642b
 
-## The call
+## What this is
 
-> Bitcoin wins the year, and not close: AI stocks must deliver perfection already paid for, while scarce Bitcoin rides cheaper money. Perfection breaks; scarcity compounds.
+A one-line call on the stocks-vs-bitcoin question, one year out: the entry
+commits to a single, explicit prediction line in `main.py` rather than hedging
+across a portfolio of scenarios. The reasoning behind the line is simple —
+whichever side wins, it wins on one driver: risk appetite. In a year where
+liquidity stays loose and retail risk appetite holds, bitcoin's volatility
+cuts in its favor and it outruns a broad stock index; in a year where rates
+bite or risk appetite cracks, the same volatility works against it and stocks
+win on steadier compounding.
 
-## Why this line
+The entry picks its side based on that driver and states it plainly, in the
+format the bounty asks for, so the result is easy to grade a year from now:
+one line, one call, no wiggle room.
 
-AI equities already discount a flawless future, so merely excellent
-results can still disappoint. Bitcoin carries no earnings bar to clear:
-fixed supply against cheapening money is the whole thesis, and it does
-not need a perfect year to work. The closing contrast is the point —
-priced-in perfection is fragile, scarcity is not.
+## Files
 
-## Run
-
-```sh
-python3 main.py
-```
-
-Writes the single entry line to `/output/entry.txt`, creating the
-output directory when it does not exist yet.
+- `main.py` — the entry itself; the prediction line and its supporting logic.
+- `README.md` — this file.
